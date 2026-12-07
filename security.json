@@ -1,0 +1,124 @@
+{
+  "generatedAt": "2026-12-07T17:00:53.749Z",
+  "source": "OSV (https://osv.dev)",
+  "packages": 742,
+  "counts": {
+    "critical": 1,
+    "high": 2,
+    "medium": 0,
+    "low": 1,
+    "unknown": 0
+  },
+  "apps": [
+    {
+      "app": "android",
+      "packages": 117,
+      "counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "unknown": 0
+      }
+    },
+    {
+      "app": "back-office",
+      "packages": 277,
+      "counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "unknown": 0
+      }
+    },
+    {
+      "app": "backend",
+      "packages": 53,
+      "counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "unknown": 0
+      }
+    },
+    {
+      "app": "web-app",
+      "packages": 277,
+      "counts": {
+        "critical": 1,
+        "high": 2,
+        "medium": 0,
+        "low": 1,
+        "unknown": 0
+      }
+    },
+    {
+      "app": "website",
+      "packages": 18,
+      "counts": {
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0,
+        "unknown": 0
+      }
+    }
+  ],
+  "findings": [
+    {
+      "level": "critical",
+      "app": "web-app",
+      "ecosystem": "npm",
+      "package": "cross-spawn",
+      "version": "7.0.6",
+      "fixed": "7.1.0",
+      "scope": "dev",
+      "id": "GHSA-ghv9-86vm-4v8m",
+      "cve": "CVE-2026-137199",
+      "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+      "url": "https://osv.dev/vulnerability/GHSA-ghv9-86vm-4v8m"
+    },
+    {
+      "level": "high",
+      "app": "web-app",
+      "ecosystem": "npm",
+      "package": "cross-spawn",
+      "version": "7.0.6",
+      "fixed": "7.1.0",
+      "scope": "dev",
+      "id": "GHSA-m6qr-m48x-3xhh",
+      "cve": "CVE-2026-137198",
+      "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+      "url": "https://osv.dev/vulnerability/GHSA-m6qr-m48x-3xhh"
+    },
+    {
+      "level": "high",
+      "app": "web-app",
+      "ecosystem": "npm",
+      "package": "cross-spawn",
+      "version": "7.0.6",
+      "fixed": "7.1.1",
+      "scope": "dev",
+      "id": "GHSA-w3gc-668g-rf8f",
+      "cve": "CVE-2026-137197",
+      "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+      "url": "https://osv.dev/vulnerability/GHSA-w3gc-668g-rf8f"
+    },
+    {
+      "level": "low",
+      "app": "web-app",
+      "ecosystem": "npm",
+      "package": "minimatch",
+      "version": "11.0.8",
+      "fixed": "11.0.10",
+      "scope": "dev",
+      "id": "GHSA-3924-r96c-gp9w",
+      "cve": "CVE-2026-141514",
+      "summary": "minimatch: Proto Key Bypasses Cache-Key Weighting in minimatch's Shared Matcher Cache",
+      "url": "https://osv.dev/vulnerability/GHSA-3924-r96c-gp9w"
+    }
+  ],
+  "notScanned": []
+}
